@@ -6,4 +6,4 @@ Notify the user of any update made such as removing an item. The message can als
 
 Snap SnackBar, we are overlapping FAB!
 
-![snakbar overlapping floating action button!](https://drive.google.com/open?id=0B1pVJuNstBevbnFWeV9maXo5bUk)
+![snakbar overlapping floating action button!](https://lh3.googleusercontent.com/GwEuDIwK1By6wbq0k8Wk7LJKbGG7SxxLVTZZBx1xC-5-3aej889YQF0zuJGJf62F_lmDdElDeg4AFsM=w3840-h1860-rw)
