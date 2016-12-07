@@ -6,4 +6,4 @@ Notify the user of any update made such as removing an item. The message can als
 
 Snap SnackBar, we are overlapping FAB!
 
-SnackBar checks if the layout of the view is CoordinatorLayout in order to snap to the bottom and keep its content visible at the top. Otherwise; it simply figures out the root layout is a Framelayout and attaches itself right on top, as it is part of a stack while keeping its gravity at the bottom. Next step is then change to CoordinatorLayout instead of FrameLayout for activity_main.xml
+SnackBar checks if the layout of the view is CoordinatorLayout in order to snap to the bottom and keep its content visible at the top. Otherwise; it simply figures out the root layout is a Framelayout and attaches itself right on top level, as it is part of a stack while keeping its gravity at the bottom. Next step is then change to CoordinatorLayout instead of FrameLayout for activity_main.xml
