@@ -16,3 +16,5 @@ Snackbar snackbarWithOption = Snackbar.make( v, "Hello from SnackBar maker!", Sn
          snackbarWithOption.setAction("RETRY", view -> {
             Snackbar.make( view, "File loaded!", Snackbar.LENGTH_LONG).show();
          });`
+
+There is more room on MainActivity.java in regards to customize a snackbar by applying different colors to background, text color, and action text color!
