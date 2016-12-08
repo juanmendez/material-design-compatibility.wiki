@@ -13,3 +13,5 @@ TextInputLayout wraps EditText. Based on EditText's hint, TextInputLayout displa
             android:layout_height="wrap_content"
             android:hint="@string/username_hint"/>
     </android.support.design.widget.TextInputLayout>
+
+Because I used [Android Annotations](http://androidannotations.org/), I am finding it a lot easier to write the code for these demos which were originally written in Pluralsight's [Material Design Support Library](https://app.pluralsight.com/library/courses/android-material-design-design-support-library).
