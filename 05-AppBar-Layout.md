@@ -32,7 +32,7 @@ Having that in place, we configure within xml like this:
 Toolbar does its scroll configuration using layout_scrollFlags, and NestedScrollView using layout_behavior. That last attribute can used in place of a recyclerview. Here are other notes for each of the two attributes.
 
 layout_scrollFlags
-* always add scroll; otherwise, it won't work.
+* scroll must be always available, and the one of the following options.
 * enterAlways, hides on scrolling down, but shows just when starting to scroll up
 * enterAlwaysCollapse, does the same except it shows until scrolling up to the very top. 
 * exitUntilCollapsed, for this branch demo, this didn't work, but accordingly it keeps the toolbar pinned when content is scrolled down. [See video.](https://goo.gl/7NOaE8)
