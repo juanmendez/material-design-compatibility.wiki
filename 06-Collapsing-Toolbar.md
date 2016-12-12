@@ -29,6 +29,8 @@ This is the last branch made, and I really enjoyed going over the code changes a
 	</android.support.design.widget.AppBarLayout>
 
 
-Now there is a new CollapsingToolbarLayout in between AppBarLayout and ToolBar. The CollapsingToolBarLayout can be a bit taller than the toolbar. Once the user scrolls down, the CollapsingToolBarLayout squeezes and goes in height to fit the toolbar. The CollapsingToolbarLayout is similar to the relative layout, so in the demo there is an image behind the toolbar which is expanded. I then realized that the CollapsingToolbarLayout keeps the background color of the titleBar instead; otherwise, there is a stripe of that color on top of the CollapsingToolbarLayout. 
+Now there is a new CollapsingToolbarLayout in between AppBarLayout and ToolBar. The collapsingToolbarLayout can be a bit taller than the toolbar. Once the user scrolls down, the collapsingToolbarLayout squeezes and goes in height to fit the toolbar. The collapsingToolbarLayout is similar to the relative layout, so in the demo there is an image behind the toolbar which is expanded. I then realized that the collapsingToolbarLayout keeps the background color of the titleBar instead; otherwise, there is a stripe of that color on top of the collapsingToolbarLayout . 
 
-It's a good practice to make the coordinatorLayout, appBarLayout, and collapsingToolbar to have id's. So that when the abbBarLayout is collapsed, then it keeps like that upon rotation. In my case that wasn't working, and then read over that missing id's couldn't keep up with the state.
+It's a good practice to make the coordinatorLayout, appBarLayout, and collapsingToolbarLayout to have id's. So that when the appBarLayoutis collapsed, then it keeps like that upon rotation. In my case that wasn't working, and then read over that missing id's couldn't keep up with the state.
+
+There is also layout_collapseMode applied to the children of collapsingToolbarLayout. We have the imageView having the parallax, and the toolbar having the pin mode.
