@@ -35,6 +35,10 @@ layout_scrollFlags
 * always add scroll; otherwise, it won't work.
 * enterAlways, hides on scrolling down, but shows just when starting to scroll up
 * enterAlwaysCollapse, does the same except it shows until scrolling up to the very top. 
-* exitUntilCollapsed, for this branch demo, this didn't work, but accordingly it keeps the view scrolled off until it is collapsed. 
+* exitUntilCollapsed, for this branch demo, this didn't work, but accordingly it keeps the toolbar pinned when content is scrolled down. [See video.](https://goo.gl/7NOaE8)
+
+
+layout_behavior:
+
 
 
