@@ -44,4 +44,6 @@ layout_behavior:
 
 I noticed the demo showed the AppBarLayout having fitsSystemWindows, and it turns out this property helps this layout to keep a padding and avoid having to hide the system windows. [Here is more about this subject.](https://medium.com/google-developers/why-would-i-want-to-fitssystemwindows-4e26d9ce1eec#.g904zqdwk)
 
+[There is also a good source of information in regards to these features of Material Design.](http://android-developers.blogspot.com/2015/05/android-design-support-library.html)
+
 
