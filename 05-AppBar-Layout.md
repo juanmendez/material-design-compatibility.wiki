@@ -39,6 +39,9 @@ layout_scrollFlags
 
 
 layout_behavior:
+* bottom_sheet_behavior: this one as for my demo is leaving a gap in between the toolbar and linearlayout. 
+* appbar_scrolling_view_behavior: this one is simple and is used to sync with the CoordinatorLayout for it to know the content is being scrolled, and so the AppBarLayout must also slide away or come back to the screen.
 
+I noticed the demo showed the AppBarLayout having fitsSystemWindows, and it turns out this property helps this layout to keep a padding and avoid having to hide the system windows. [Here is more about this subject.](https://medium.com/google-developers/why-would-i-want-to-fitssystemwindows-4e26d9ce1eec#.g904zqdwk)
 
 
